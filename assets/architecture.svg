@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 552" width="1200" height="552" role="img" aria-labelledby="title description">
+<title id="title">Crypto price streaming in Microsoft Fabric</title>
+<desc id="description">The Binance.US REST API feeds a Python notebook. Eventstream converts price and time fields, then routes events to the KQL database in Eventhouse for queries and a live dashboard. Optional routes include Power Automate input, Reflex alerts, and Power BI reporting.</desc>
+<rect width="1200" height="552" rx="22" fill="#0d1c30"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f5f9ff">
+<rect x="30" y="27" width="6" height="28" rx="3" fill="#63e4ca"/>
+<text x="50" y="50" font-weight="700" font-size="27">Crypto price streaming</text>
+<text x="763" y="48" fill="#69e2ca" font-weight="700" font-size="16" letter-spacing="1.5">FABRIC REAL-TIME INTELLIGENCE</text>
+<path d="M30 75H1170" stroke="#294158"/>
+<g fill="#c4d6e9" font-weight="700" font-size="15" letter-spacing="1.4">
+<text x="30" y="113">01   COLLECT</text>
+<text x="333" y="113">02   TRANSFORM</text>
+<text x="640" y="113">03   STORE</text>
+<text x="925" y="113">04   ANALYZE</text>
+</g>
+<g fill="#1a324d">
+<rect x="30" y="136" width="250" height="87" rx="13"/>
+<rect x="30" y="259" width="250" height="93" rx="13"/>
+<rect x="333" y="215" width="256" height="137" rx="13"/>
+<rect x="640" y="215" width="234" height="137" rx="13"/>
+<rect x="925" y="136" width="245" height="98" rx="13"/>
+<rect x="925" y="259" width="245" height="93" rx="13"/>
+</g>
+<g fill="none" stroke="#65e5ca" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+<path d="M155 223V253m-6-7 6 7 6-7M280 305H327m-7-6 7 6-7 6M589 284H634m-7-6 7 6-7 6M874 284H898V185H919m-7-6 7 6-7 6M898 284V305H919m-7-6 7 6-7 6"/>
+</g>
+<g font-size="20" font-weight="700">
+<text x="82" y="171">Binance.US API</text>
+<text x="82" y="295" font-size="18">Python notebook</text>
+<text x="388" y="252">Eventstream</text>
+<text x="693" y="252">Eventhouse</text>
+<text x="979" y="173">Real-Time</text>
+<text x="979" y="198">Dashboard</text>
+<text x="979" y="295">KQL Queryset</text>
+</g>
+<g fill="#d4e0ec" font-size="17">
+<text x="49" y="201">Ticker price snapshots</text>
+<text x="49" y="327">Timestamp and publish</text>
+<text x="353" y="289">Custom endpoint</text>
+<text x="353" y="319">Parse prices and times</text>
+<text x="660" y="289">KQL database</text>
+<text x="660" y="319">Price observations</text>
+<text x="979" y="221" font-size="15">Table and trend line</text>
+<text x="945" y="327">Filter and rank prices</text>
+</g>
+<g fill="none" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<path d="M48 169L55 161 61 166 73 153M65 153H73V161" stroke="#ffcd68"/>
+<path d="M55 279L48 288 55 296M66 279L73 288 66 296M63 277L58 298" stroke="#88caff"/>
+<path d="M353 235H360Q365 235 367 240L370 246Q372 251 378 251M353 251H360Q365 251 367 246L370 240Q372 235 378 235M353 243H360" stroke="#68e5ca"/>
+<g stroke="#78cbfa">
+<ellipse cx="666" cy="235" rx="12" ry="4.5"/>
+<path d="M654 235V251C654 258 678 258 678 251V235M654 243C654 250 678 250 678 243"/>
+</g>
+<path stroke="#6ce2c7" d="M944 158H968V178H944ZM949 172L954 167 959 170 964 163"/>
+<circle cx="954" cy="285" r="9" stroke="#b9b2ff"/><path d="M961 292L968 299" stroke="#b9b2ff"/>
+</g>
+<g fill="#13283e" stroke="#536884" stroke-width="1.4">
+<rect x="30" y="400" width="250" height="78" rx="12"/>
+<rect x="333" y="400" width="256" height="78" rx="12"/>
+<rect x="925" y="400" width="245" height="78" rx="12"/>
+</g>
+<g stroke="#a7b9d3" stroke-width="2.5" stroke-linecap="round" fill="none">
+<path d="M280 439H306V375H378V359M461 352V393M1047 352V393" stroke-dasharray="6 6"/>
+<path d="M372 365L378 358 384 365M455 386L461 394 467 386M1041 386L1047 394 1053 386"/>
+</g>
+<g font-size="19" font-weight="700" fill="#d7e3f5">
+<text x="50" y="431">Power Automate</text><text x="353" y="431">Reflex</text><text x="945" y="431">Power BI</text>
+</g>
+<g font-size="16" fill="#c1cfe0">
+<text x="50" y="456">Send events</text><text x="353" y="456">Trigger alerts</text><text x="945" y="456">Build reports</text>
+<path d="M30 518H75" stroke="#65e5ca" stroke-width="3"/>
+<text x="86" y="524">Implemented flow</text>
+<path d="M265 518H310" stroke="#a7b9d3" stroke-width="2.5" stroke-dasharray="6 5"/>
+<text x="323" y="524">Optional integration</text>
+</g></g></svg>
